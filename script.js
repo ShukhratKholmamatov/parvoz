@@ -28,11 +28,11 @@ const I18N = {
     'features.eyebrow': 'Ichida nima bor',
     'features.title': 'Bola uchun odat vositasi. Ota-ona uchun xotirjamlik.',
     'feat.1t': "Avtomatik mashg'ulot rejalari",
-    'feat.1d': "Har bir reja bolaning yoshi, o'rni va maqsadiga moslashtirilgan — futbolga xos mashqlar, umumiy fitnes emas. U har kuni yangilanadi, mashg'ulot hech qachon zeriktirmaydi.",
-    'feat.2t': 'Yugurishni kuzatish', 'feat.2d': "GPS orqali kuzatilgan yugurish masofa va tezlikni qayd etilgan harakatga aylantiradi.",
-    'feat.3t': 'Suv eslatmalari', 'feat.3d': "Yumshoq eslatmalar yosh sportchini suv ichib turishga undaydi.",
-    'feat.4t': 'Ballar va darajalar', 'feat.4d': "Barqarorlikni rag'batlantiradigan va kunlik seriyalarni quradigan o'yin tizimi.",
-    'feat.5t': "Real vaqtli ogohlantirishli ota-ona paneli", 'feat.5d': "Bola nima qilganini oddiy ko'rinishda — rejadagi mashg'ulot o'tkazib yuborilishi bilanoq darhol ogohlantirish bilan. Nazoratsiz shaffoflik.",
+    'feat.1d': "Yosh, o'rin va maqsadga mos futbol rejasi — har kuni yangilanadi.",
+    'feat.2t': 'Yugurishni kuzatish', 'feat.2d': "GPS yugurishlar masofa va tempni aniq natijaga aylantiradi.",
+    'feat.3t': 'Suv eslatmalari', 'feat.3d': "Yumshoq eslatmalar suv ichishni unutmaslikka yordam beradi.",
+    'feat.4t': 'Ballar va darajalar', 'feat.4d': "Ball va seriyalar barqaror mashg'ulotni rag'batlantiradi.",
+    'feat.5t': "Ota-ona paneli va ogohlantirishlar", 'feat.5d': "Bola nima qilgani ko'rinadi — seans o'tkazilsa, darhol ogohlantiradi.",
     'roles.eyebrow': 'Uchta rol, bitta tizim', 'roles.title': "Har kimga mos ko'rinish.",
     'role.player': "O'yinchi", 'role.p1': 'Kundalik avtomatik reja', 'role.p2': 'Yugurish va suv eslatmalari', 'role.p3': 'Ballar, darajalar, seriyalar', 'role.p4': "Eng zo'r lahzalarni ulashish",
     'role.parent': 'Ota-ona', 'role.pa1': 'Oddiy natija paneli', 'role.pa2': "O'tkazib yuborilgan seans haqida ogohlantirish", 'role.pa3': 'Har bola uchun oylik obuna', 'role.pa4': 'Nazoratsiz xotirjamlik', 'role.flag': "Obunani to'laydi",
@@ -40,7 +40,8 @@ const I18N = {
     'scout.eyebrow': 'Kashf etiling', 'scout.title': "O'yiningizni yuklang. Skautlar ko'z o'ngida bo'ling.",
     'scout.text': "Parvoz shunchaki mashg'ulot emas — bu vitrina. Yosh futbolchilar o'yin videolarini yuklaydi, profil yaratadi va o'z karerasini o'zgartira oladigan skautlarga o'zini taqdim etadi.",
     'scout.c1': "O'yin va mashg'ulot videolarini yuklash", 'scout.c2': "Ulashsa bo'ladigan o'yinchi profili", 'scout.c3': 'Video yonida natija maʼlumotlari',
-    'scout.cta': 'Profil yaratish', 'scout.vtitle': "O'yin lahzalari", 'scout.vmeta': 'Qanot · U14 · 12-daraja', 'scout.vpts': '+250 ball',
+    'scout.cta': 'Profil yaratish', 'scout.vtitle': "O'yin lahzalari", 'scout.vmeta': 'Qanot · U12 · 12-daraja', 'scout.vpts': '+250 ball',
+    'scout.transfer': "«Paxtakor»ga transfer qilindi",
     'pricing.eyebrow': 'Narx', 'pricing.title': 'Bitta narx. Hamma narsa ichida.', 'pricing.lead': "Oddiy va shaffof. Ota-ona to'laydi.",
     'pricing.badge': "To'liq kirish", 'pricing.plan': 'Parvoz Pro', 'pricing.per': "so'm / oy",
     'pricing.f1': "Kundalik mashg'ulot rejasi", 'pricing.f2': 'Yugurishni kuzatish, ballar va darajalar', 'pricing.f3': 'Suv eslatmalari', 'pricing.f4': "Real vaqtli ogohlantirishli ota-ona paneli", 'pricing.f5': 'Video yuklash va skaut profili',
@@ -78,11 +79,11 @@ const I18N = {
     'features.eyebrow': 'Что внутри',
     'features.title': 'Инструмент привычки для ребёнка. Спокойствие для родителя.',
     'feat.1t': 'Автоматические планы тренировок',
-    'feat.1d': 'Каждый план подобран под возраст, позицию и цели ребёнка — футбольные упражнения, а не общий фитнес. Обновляется каждый день, тренировки не приедаются.',
-    'feat.2t': 'Отслеживание пробежек', 'feat.2d': 'GPS-пробежки превращают дистанцию и темп в подтверждённое усилие.',
-    'feat.3t': 'Напоминания о воде', 'feat.3d': 'Мягкие напоминания помогают юному спортсмену пить достаточно воды.',
-    'feat.4t': 'Очки и уровни', 'feat.4d': 'Игровая система, поощряющая постоянство и выстраивающая ежедневные серии.',
-    'feat.5t': 'Родительская панель с уведомлениями', 'feat.5d': 'Простой обзор того, что реально сделал ребёнок — с мгновенным уведомлением, как только тренировка пропущена. Прозрачность без слежки.',
+    'feat.1d': 'План под возраст, позицию и цели — обновляется каждый день.',
+    'feat.2t': 'Отслеживание пробежек', 'feat.2d': 'GPS-пробежки превращают дистанцию и темп в результат.',
+    'feat.3t': 'Напоминания о воде', 'feat.3d': 'Мягкие напоминания помогают вовремя пить воду.',
+    'feat.4t': 'Очки и уровни', 'feat.4d': 'Очки и серии поощряют постоянные тренировки.',
+    'feat.5t': 'Панель родителя и уведомления', 'feat.5d': 'Видно, что сделал ребёнок — и сразу уведомит о пропуске.',
     'roles.eyebrow': 'Три роли, одна система', 'roles.title': 'Каждому — свой вид.',
     'role.player': 'Игрок', 'role.p1': 'Ежедневный авто-план', 'role.p2': 'Пробежки и напоминания о воде', 'role.p3': 'Очки, уровни, серии', 'role.p4': 'Делиться лучшими моментами',
     'role.parent': 'Родитель', 'role.pa1': 'Простая панель прогресса', 'role.pa2': 'Уведомления о пропущенных тренировках', 'role.pa3': 'Ежемесячная подписка на ребёнка', 'role.pa4': 'Спокойствие без слежки', 'role.flag': 'Оплачивает подписку',
@@ -90,7 +91,8 @@ const I18N = {
     'scout.eyebrow': 'Будь замечен', 'scout.title': 'Загружай свою игру. Попади в поле зрения скаутов.',
     'scout.text': 'Parvoz — это не только тренировки, это витрина. Юные футболисты загружают видео своей игры, собирают профиль и представляют себя скаутам, способным изменить их карьеру.',
     'scout.c1': 'Загрузка видео матчей и тренировок', 'scout.c2': 'Профиль игрока, которым можно делиться', 'scout.c3': 'Данные прогресса рядом с видео',
-    'scout.cta': 'Создать профиль', 'scout.vtitle': 'Лучшие моменты', 'scout.vmeta': 'Вингер · U14 · Уровень 12', 'scout.vpts': '+250 очков',
+    'scout.cta': 'Создать профиль', 'scout.vtitle': 'Лучшие моменты', 'scout.vmeta': 'Вингер · U12 · Уровень 12', 'scout.vpts': '+250 очков',
+    'scout.transfer': 'Перешёл в «Пахтакор»',
     'pricing.eyebrow': 'Цена', 'pricing.title': 'Одна цена. Всё включено.', 'pricing.lead': 'Просто и прозрачно. Оплачивает родитель.',
     'pricing.badge': 'Полный доступ', 'pricing.plan': 'Parvoz Pro', 'pricing.per': 'сум / мес',
     'pricing.f1': 'Ежедневный план тренировок', 'pricing.f2': 'Отслеживание пробежек, очки и уровни', 'pricing.f3': 'Напоминания о воде', 'pricing.f4': 'Родительская панель с уведомлениями', 'pricing.f5': 'Загрузка видео и профиль для скаутов',
@@ -165,7 +167,7 @@ const io = new IntersectionObserver((entries) => {
     }
   });
 }, { threshold: 0.14, rootMargin: '0px 0px -8% 0px' });
-document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+document.querySelectorAll('.reveal, .fc-reveal').forEach((el) => io.observe(el));
 
 // ===== Count-up stats =====
 document.querySelectorAll('.stat-num').forEach((el) => {
@@ -190,91 +192,18 @@ document.querySelectorAll('.stat-num').forEach((el) => {
 // ===== Parallax glow =====
 const glows = document.querySelectorAll('.glow');
 
-// ===== Hand-drawn flow lines that draw on scroll =====
-const flowCont = document.getElementById('flowLines');
-const flowDefs = [
-  { W: 210, svg: 'flowLeft', path: 'pathLeft', dot: 'dotLeft', amp: 62, harm: 0.32, phase: 0.0,  waveUnit: 600 },
-  { W: 210, svg: 'flowRight', path: 'pathRight', dot: 'dotRight', amp: 50, harm: 0.14, phase: 1.7, waveUnit: 820 },
-];
-const flows = [];
-
-function buildFlow() {
-  const H = Math.max(document.documentElement.scrollHeight, window.innerHeight);
-  flowCont.style.height = H + 'px';
-  flows.length = 0;
-
-  flowDefs.forEach((d) => {
-    const svg = document.getElementById(d.svg);
-    const path = document.getElementById(d.path);
-    const dot = document.getElementById(d.dot);
-    const W = d.W;
-    svg.setAttribute('width', W);
-    svg.setAttribute('height', H);
-    svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
-
-    const waves = H / d.waveUnit;
-    const steps = Math.max(30, Math.floor(H / 18));
-    const cx = W * 0.5;
-    const pts = [];
-    for (let i = 0; i <= steps; i++) {
-      const t = i / steps;
-      const a = t * waves * 2 * Math.PI + d.phase;
-      const x = cx + Math.sin(a) * d.amp + Math.sin(a * 2) * d.amp * d.harm;
-      pts.push({ x, y: t * H });
-    }
-    // Smooth path through the points
-    let dstr = `M ${pts[0].x.toFixed(1)} ${pts[0].y.toFixed(1)}`;
-    for (let i = 1; i < pts.length - 1; i++) {
-      const mx = (pts[i].x + pts[i + 1].x) / 2;
-      const my = (pts[i].y + pts[i + 1].y) / 2;
-      dstr += ` Q ${pts[i].x.toFixed(1)} ${pts[i].y.toFixed(1)} ${mx.toFixed(1)} ${my.toFixed(1)}`;
-    }
-    const last = pts[pts.length - 1];
-    dstr += ` L ${last.x.toFixed(1)} ${last.y.toFixed(1)}`;
-    path.setAttribute('d', dstr);
-
-    const len = path.getTotalLength();
-    path.style.strokeDasharray = len;
-    path.style.strokeDashoffset = len;
-    flows.push({ path, dot, len });
-  });
-  frame();
-}
-
 let ticking = false;
 function frame() {
   const y = window.scrollY || 0;
-  const p = scrollProgressPct(); // 0..1 down the page
-
   glows.forEach((g, i) => {
     g.style.transform = `translateY(${y * (i + 1) * 0.06}px)`;
-  });
-
-  const drawn = Math.min(Math.max(p * 1.04, 0), 1); // draw slightly ahead of scroll
-  flows.forEach((f) => {
-    f.path.style.strokeDashoffset = f.len * (1 - drawn);
-    if (drawn > 0.01 && drawn < 0.995) {
-      const pt = f.path.getPointAtLength(f.len * drawn);
-      f.dot.setAttribute('cx', pt.x);
-      f.dot.setAttribute('cy', pt.y);
-      f.dot.style.opacity = 1;
-    } else {
-      f.dot.style.opacity = 0;
-    }
   });
   ticking = false;
 }
 window.addEventListener('scroll', () => {
   if (!ticking) { ticking = true; requestAnimationFrame(frame); }
 }, { passive: true });
-
-let rzTimer;
-window.addEventListener('resize', () => {
-  clearTimeout(rzTimer);
-  rzTimer = setTimeout(buildFlow, 200);
-}, { passive: true });
-window.addEventListener('load', buildFlow);
-buildFlow();
+frame();
 
 // ===== Feature card spotlight (cursor follow) =====
 document.querySelectorAll('.feature-card').forEach((card) => {
@@ -292,3 +221,92 @@ burger.addEventListener('click', () => links.classList.toggle('open'));
 links.querySelectorAll('a').forEach((a) =>
   a.addEventListener('click', () => links.classList.remove('open'))
 );
+
+// ===== Football-boot cursor + click-to-spawn bouncing balls =====
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fineHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+// Custom boot cursor (desktop / fine-pointer only)
+if (fineHover) {
+  const boot = document.createElement('div');
+  boot.className = 'boot-cursor';
+  boot.textContent = '👟';
+  document.body.appendChild(boot);
+  document.body.classList.add('boot-active');
+  let bx = window.innerWidth / 2, by = window.innerHeight / 2, kick = 0;
+  window.addEventListener('pointermove', (e) => { bx = e.clientX; by = e.clientY; }, { passive: true });
+  window.addEventListener('pointerdown', () => { kick = 1; });
+  (function bootLoop() {
+    kick *= 0.82;
+    const rot = -18 - kick * 26;
+    boot.style.transform = `translate(${bx - 13}px, ${by - 13}px) rotate(${rot}deg) scale(${1 + kick * 0.25})`;
+    requestAnimationFrame(bootLoop);
+  })();
+}
+
+// Bouncing balls physics
+const balls = [];
+let ballRunning = false;
+const G = 0.62, REST = 0.72, FRIC = 0.992, WALL = 0.68;
+
+function spawnBalls(x, y) {
+  if (reduceMotion) return;
+  const n = 9 + Math.floor(Math.random() * 6);
+  for (let i = 0; i < n; i++) {
+    const el = document.createElement('div');
+    el.className = 'kick-ball';
+    el.textContent = '⚽';
+    const size = 18 + Math.random() * 22;
+    el.style.fontSize = size + 'px';
+    document.body.appendChild(el);
+    balls.push({
+      el, x, y, size,
+      vx: (Math.random() - 0.5) * 16,
+      vy: -(5 + Math.random() * 13),
+      rot: 0, spin: (Math.random() - 0.5) * 22, life: 0,
+    });
+  }
+  // Cap total balls
+  while (balls.length > 140) { balls[0].el.remove(); balls.shift(); }
+  if (!ballRunning) { ballRunning = true; requestAnimationFrame(ballFrame); }
+}
+
+function ballFrame() {
+  const vw = window.innerWidth, vh = window.innerHeight;
+  for (let i = balls.length - 1; i >= 0; i--) {
+    const b = balls[i];
+    b.vy += G; b.vx *= FRIC;
+    b.x += b.vx; b.y += b.vy; b.rot += b.spin;
+    if (b.y > vh - b.size) { b.y = vh - b.size; b.vy *= -REST; b.vx *= 0.86; b.spin *= 0.86; if (Math.abs(b.vy) < 1.3) b.vy = 0; }
+    if (b.x < 0) { b.x = 0; b.vx *= -WALL; }
+    else if (b.x > vw - b.size) { b.x = vw - b.size; b.vx *= -WALL; }
+    b.life++;
+    let op = 1;
+    if (b.life > 240) op = Math.max(0, 1 - (b.life - 240) / 60);
+    b.el.style.opacity = op;
+    b.el.style.transform = `translate(${b.x}px, ${b.y}px) rotate(${b.rot}deg)`;
+    if (b.life > 300) { b.el.remove(); balls.splice(i, 1); }
+  }
+  if (balls.length) requestAnimationFrame(ballFrame);
+  else ballRunning = false;
+}
+
+window.addEventListener('pointerdown', (e) => spawnBalls(e.clientX, e.clientY));
+
+// ===== Scout highlight video =====
+const scoutVideo = document.getElementById('scoutVideo');
+if (scoutVideo) {
+  const fb = document.getElementById('videoFallback');
+  const muteBtn = document.getElementById('videoMute');
+  scoutVideo.addEventListener('loadeddata', () => { if (fb) fb.style.display = 'none'; });
+  scoutVideo.addEventListener('error', () => { if (fb) fb.style.display = 'grid'; if (muteBtn) muteBtn.style.display = 'none'; });
+  scoutVideo.play().catch(() => {});
+  if (muteBtn) {
+    muteBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      scoutVideo.muted = !scoutVideo.muted;
+      muteBtn.textContent = scoutVideo.muted ? '🔇' : '🔊';
+      if (!scoutVideo.muted) scoutVideo.play().catch(() => {});
+    });
+  }
+}

@@ -23,18 +23,6 @@
     <div class="grid-overlay"></div>
   </div>
 
-  <!-- Hand-drawn flow lines that draw on scroll -->
-  <div class="flow-lines" id="flowLines" aria-hidden="true">
-    <svg class="flow-svg flow-left" id="flowLeft">
-      <path id="pathLeft" class="flow-path path-pink" fill="none" />
-      <circle id="dotLeft" class="flow-dot dot-pink" r="6" />
-    </svg>
-    <svg class="flow-svg flow-right" id="flowRight">
-      <path id="pathRight" class="flow-path path-purple" fill="none" />
-      <circle id="dotRight" class="flow-dot dot-purple" r="6" />
-    </svg>
-  </div>
-
   <!-- Nav -->
   <header class="nav" id="nav">
     <a href="#top" class="nav-brand">
@@ -172,30 +160,30 @@
       <h2 data-i18n="features.title">Bola uchun odat vositasi. Ota-ona uchun xotirjamlik.</h2>
     </div>
     <div class="feature-grid">
-      <article class="feature-card reveal span-2">
+      <article class="feature-card fc-reveal span-2">
         <div class="feature-ico">🧠</div>
         <h3 data-i18n="feat.1t">Avtomatik mashg'ulot rejalari</h3>
-        <p data-i18n="feat.1d">Har bir reja bolaning yoshi, o'rni va maqsadiga moslashtirilgan — futbolga xos mashqlar, umumiy fitnes emas. U har kuni yangilanadi, mashg'ulot hech qachon zeriktirmaydi.</p>
+        <p data-i18n="feat.1d">Yosh, o'rin va maqsadga mos futbol rejasi — har kuni yangilanadi.</p>
       </article>
-      <article class="feature-card reveal">
+      <article class="feature-card fc-reveal">
         <div class="feature-ico">🏃</div>
         <h3 data-i18n="feat.2t">Yugurishni kuzatish</h3>
-        <p data-i18n="feat.2d">GPS orqali kuzatilgan yugurish masofa va tezlikni qayd etilgan harakatga aylantiradi.</p>
+        <p data-i18n="feat.2d">GPS yugurishlar masofa va tempni aniq natijaga aylantiradi.</p>
       </article>
-      <article class="feature-card reveal">
+      <article class="feature-card fc-reveal">
         <div class="feature-ico">💧</div>
         <h3 data-i18n="feat.3t">Suv eslatmalari</h3>
-        <p data-i18n="feat.3d">Yumshoq eslatmalar yosh sportchini suv ichib turishga undaydi.</p>
+        <p data-i18n="feat.3d">Yumshoq eslatmalar suv ichishni unutmaslikka yordam beradi.</p>
       </article>
-      <article class="feature-card reveal">
+      <article class="feature-card fc-reveal">
         <div class="feature-ico">🏆</div>
         <h3 data-i18n="feat.4t">Ballar va darajalar</h3>
-        <p data-i18n="feat.4d">Barqarorlikni rag'batlantiradigan va kunlik seriyalarni quradigan o'yin tizimi.</p>
+        <p data-i18n="feat.4d">Ball va seriyalar barqaror mashg'ulotni rag'batlantiradi.</p>
       </article>
-      <article class="feature-card reveal span-2">
+      <article class="feature-card fc-reveal span-2">
         <div class="feature-ico">📊</div>
-        <h3 data-i18n="feat.5t">Real vaqtli ogohlantirishli ota-ona paneli</h3>
-        <p data-i18n="feat.5d">Bola nima qilganini oddiy ko'rinishda — rejadagi mashg'ulot o'tkazib yuborilishi bilanoq darhol ogohlantirish bilan. Nazoratsiz shaffoflik.</p>
+        <h3 data-i18n="feat.5t">Ota-ona paneli va ogohlantirishlar</h3>
+        <p data-i18n="feat.5d">Bola nima qilgani ko'rinadi — seans o'tkazilsa, darhol ogohlantiradi.</p>
       </article>
     </div>
   </section>
@@ -258,16 +246,23 @@
       <div class="scout-visual reveal">
         <div class="video-card">
           <div class="video-thumb">
-            <div class="play">▶</div>
+            <video id="scoutVideo" class="video-el" src="assets/aza123.mov" autoplay muted loop playsinline preload="metadata"></video>
+            <div class="video-fallback" id="videoFallback"><div class="play">▶</div></div>
             <div class="video-live">● REC</div>
+            <div class="video-mute" id="videoMute" title="Sound">🔇</div>
           </div>
           <div class="video-meta">
             <div class="video-avatar"><img src="assets/logo.png" alt=""/></div>
             <div>
               <strong data-i18n="scout.vtitle">O'yin lahzalari</strong>
-              <span data-i18n="scout.vmeta">Qanot · U14 · 12-daraja</span>
+              <span data-i18n="scout.vmeta">Qanot · U12 · 12-daraja</span>
             </div>
             <div class="video-pts" data-i18n="scout.vpts">+250 ball</div>
+          </div>
+          <div class="transfer-row">
+            <img src="assets/pakhtakor.png" alt="Pakhtakor" class="transfer-logo" />
+            <span class="transfer-text" data-i18n="scout.transfer">«Paxtakor»ga transfer qilindi</span>
+            <span class="transfer-check">✓</span>
           </div>
         </div>
       </div>
