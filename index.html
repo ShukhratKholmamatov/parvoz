@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parvoz — Mashq qil. Kuzat. Daraja osh.</title>
+  <meta name="description" content="Parvoz — yosh futbolchilar uchun mashg'ulot va rivojlanishni kuzatish ilovasi." />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Progress bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Background glow layers -->
+  <div class="bg-mesh" aria-hidden="true">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="glow glow-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Hand-drawn flow lines that draw on scroll -->
+  <div class="flow-lines" id="flowLines" aria-hidden="true">
+    <svg class="flow-svg flow-left" id="flowLeft">
+      <path id="pathLeft" class="flow-path path-pink" fill="none" />
+      <circle id="dotLeft" class="flow-dot dot-pink" r="6" />
+    </svg>
+    <svg class="flow-svg flow-right" id="flowRight">
+      <path id="pathRight" class="flow-path path-purple" fill="none" />
+      <circle id="dotRight" class="flow-dot dot-purple" r="6" />
+    </svg>
+  </div>
+
+  <!-- Nav -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav-brand">
+      <img src="assets/logo.png" alt="Parvoz" class="nav-logo" />
+      <span>Parvoz</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#features" data-i18n="nav.features">Imkoniyatlar</a>
+      <a href="#loop" data-i18n="nav.how">Qanday ishlaydi</a>
+      <a href="#roles" data-i18n="nav.roles">Rollar</a>
+      <a href="#scout" data-i18n="nav.scout">Skauting</a>
+      <a href="#pricing" data-i18n="nav.pricing">Narx</a>
+    </nav>
+    <div class="lang-switch" id="langSwitch">
+      <button data-lang="uz" class="active">UZ</button>
+      <button data-lang="ru">RU</button>
+    </div>
+    <button class="theme-toggle" id="themeToggle" aria-label="Theme"><span id="themeIco">🌙</span></button>
+    <a href="#pricing" class="btn btn-primary nav-cta" data-i18n="nav.cta">Boshlash</a>
+    <button class="nav-burger" id="navBurger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div class="hero-badge reveal">
+        <span class="pulse-dot"></span> <span data-i18n="hero.badge">Yoshlar futboli — o'yin tarzida</span>
+      </div>
+      <h1 class="hero-title reveal">
+        <span data-i18n="hero.title1">Kundalik mashg'ulotni</span>
+        <span class="grad-text" data-i18n="hero.title2">ko'rinadigan natijaga aylantiring.</span>
+      </h1>
+      <p class="hero-sub reveal" data-i18n="hero.sub">
+        Parvoz yosh futbolchiga yoshi, o'yindagi o'rni va maqsadlariga moslashtirilgan
+        kundalik reja, yugurishni kuzatish hamda ballar va darajalar tizimini beradi —
+        ota-onalar esa oddiy paneldan haqiqiy natijani kuzatadi.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#pricing" class="btn btn-primary btn-lg" data-i18n="hero.cta1">Bepul sinab ko'rish</a>
+        <a href="#loop" class="btn btn-ghost btn-lg" data-i18n="hero.cta2">Qanday ishlaydi →</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat"><span class="stat-num" data-count="3">0</span><span class="stat-label" data-i18n="stat.roles">rol, bitta tsikl</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-num" data-count="365">0</span><span class="stat-label" data-i18n="stat.days">kunlik seriya</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-num" data-count="100">0</span><span class="stat-label" data-i18n="stat.football">% futbolga xos</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="hero-logo-wrap">
+        <img src="assets/logo.png" alt="" class="hero-logo" />
+        <div class="orbit orbit-1"><span>⚽</span></div>
+        <div class="orbit orbit-2"><span>🏃</span></div>
+        <div class="orbit orbit-3"><span>⭐</span></div>
+      </div>
+    </div>
+    <div class="scroll-cue"><span></span></div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <span data-i18n="m.train">Mashq qil</span><i>◆</i><span data-i18n="m.track">Kuzat</span><i>◆</i><span data-i18n="m.earn">Ball to'pla</span><i>◆</i><span data-i18n="m.level">Daraja osh</span><i>◆</i><span data-i18n="m.share">Ulash</span><i>◆</i>
+      <span data-i18n="m.train">Mashq qil</span><i>◆</i><span data-i18n="m.track">Kuzat</span><i>◆</i><span data-i18n="m.earn">Ball to'pla</span><i>◆</i><span data-i18n="m.level">Daraja osh</span><i>◆</i><span data-i18n="m.share">Ulash</span><i>◆</i>
+    </div>
+  </div>
+
+  <!-- Problem / Solution -->
+  <section class="section problem" id="problem">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="problem.eyebrow">Muammo</span>
+      <h2 data-i18n="problem.title">Ota-onalar mashg'ulot bo'layotganini ko'ra olmaydi.</h2>
+    </div>
+    <div class="split">
+      <div class="split-card reveal">
+        <div class="split-tag tag-red" data-i18n="problem.today">Bugun</div>
+        <p data-i18n="problem.todayText">Bolalar klub mashg'ulotlaridan tashqarida mashq qiladi, ammo bu ko'rinmaydi. Oddiy fitnes ilovalari bolalar uchun emas, futbolga xos emas va ota-onaga hech narsa bermaydi.</p>
+      </div>
+      <div class="split-arrow reveal">→</div>
+      <div class="split-card highlight reveal">
+        <div class="split-tag tag-blue" data-i18n="problem.with">Parvoz bilan</div>
+        <p data-i18n="problem.withText">Yosh, o'yindagi o'rin va maqsadga moslashgan kundalik reja. Yugurishni kuzatish, suv eslatmalari, ballar va darajalar — hamda mashg'ulot o'tkazib yuborilsa, real vaqtli ogohlantirish oladigan ota-ona paneli.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- The Loop -->
+  <section class="section loop" id="loop">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="loop.eyebrow">Asosiy tsikl</span>
+      <h2 data-i18n="loop.title">Besh qadam. Har kuni. Odatga aylanadi.</h2>
+      <p class="section-lead" data-i18n="loop.lead">Parvozdagi har bir funksiya shu tsiklga xizmat qiladi — aks holda u v1 dan chiqarib tashlanadi.</p>
+    </div>
+    <div class="loop-track">
+      <div class="loop-step reveal" data-step="1">
+        <div class="loop-icon">🎯</div>
+        <h3 data-i18n="loop.s1t">Mashq qil</h3>
+        <p data-i18n="loop.s1d">Yoshi, o'rni va maqsadiga qarab avtomatik yaratilgan reja.</p>
+      </div>
+      <div class="loop-line reveal"></div>
+      <div class="loop-step reveal" data-step="2">
+        <div class="loop-icon">📍</div>
+        <h3 data-i18n="loop.s2t">Kuzat</h3>
+        <p data-i18n="loop.s2d">Yugurishni kuzatish va seanslarni qayd etish nima qilinganini yozib boradi.</p>
+      </div>
+      <div class="loop-line reveal"></div>
+      <div class="loop-step reveal" data-step="3">
+        <div class="loop-icon">⚡</div>
+        <h3 data-i18n="loop.s3t">Ball to'pla</h3>
+        <p data-i18n="loop.s3d">Tugallangan seanslar harakatni ballar va seriyalarga aylantiradi.</p>
+      </div>
+      <div class="loop-line reveal"></div>
+      <div class="loop-step reveal" data-step="4">
+        <div class="loop-icon">🚀</div>
+        <h3 data-i18n="loop.s4t">Daraja osh</h3>
+        <p data-i18n="loop.s4d">Ballar darajalarni ochadi — bu o'yin kabi his qilinadi, yuk emas.</p>
+      </div>
+      <div class="loop-line reveal"></div>
+      <div class="loop-step reveal" data-step="5">
+        <div class="loop-icon">📣</div>
+        <h3 data-i18n="loop.s5t">Ulash</h3>
+        <p data-i18n="loop.s5d">Natijalar va eng zo'r lahzalarni skautlar ko'z o'ngiga qo'y.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section features" id="features">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="features.eyebrow">Ichida nima bor</span>
+      <h2 data-i18n="features.title">Bola uchun odat vositasi. Ota-ona uchun xotirjamlik.</h2>
+    </div>
+    <div class="feature-grid">
+      <article class="feature-card reveal span-2">
+        <div class="feature-ico">🧠</div>
+        <h3 data-i18n="feat.1t">Avtomatik mashg'ulot rejalari</h3>
+        <p data-i18n="feat.1d">Har bir reja bolaning yoshi, o'rni va maqsadiga moslashtirilgan — futbolga xos mashqlar, umumiy fitnes emas. U har kuni yangilanadi, mashg'ulot hech qachon zeriktirmaydi.</p>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-ico">🏃</div>
+        <h3 data-i18n="feat.2t">Yugurishni kuzatish</h3>
+        <p data-i18n="feat.2d">GPS orqali kuzatilgan yugurish masofa va tezlikni qayd etilgan harakatga aylantiradi.</p>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-ico">💧</div>
+        <h3 data-i18n="feat.3t">Suv eslatmalari</h3>
+        <p data-i18n="feat.3d">Yumshoq eslatmalar yosh sportchini suv ichib turishga undaydi.</p>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-ico">🏆</div>
+        <h3 data-i18n="feat.4t">Ballar va darajalar</h3>
+        <p data-i18n="feat.4d">Barqarorlikni rag'batlantiradigan va kunlik seriyalarni quradigan o'yin tizimi.</p>
+      </article>
+      <article class="feature-card reveal span-2">
+        <div class="feature-ico">📊</div>
+        <h3 data-i18n="feat.5t">Real vaqtli ogohlantirishli ota-ona paneli</h3>
+        <p data-i18n="feat.5d">Bola nima qilganini oddiy ko'rinishda — rejadagi mashg'ulot o'tkazib yuborilishi bilanoq darhol ogohlantirish bilan. Nazoratsiz shaffoflik.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Roles -->
+  <section class="section roles" id="roles">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="roles.eyebrow">Uchta rol, bitta tizim</span>
+      <h2 data-i18n="roles.title">Har kimga mos ko'rinish.</h2>
+    </div>
+    <div class="roles-grid">
+      <div class="role-card reveal">
+        <div class="role-emoji">⚽</div>
+        <h3 data-i18n="role.player">O'yinchi</h3>
+        <ul>
+          <li data-i18n="role.p1">Kundalik avtomatik reja</li>
+          <li data-i18n="role.p2">Yugurish va suv eslatmalari</li>
+          <li data-i18n="role.p3">Ballar, darajalar, seriyalar</li>
+          <li data-i18n="role.p4">Eng zo'r lahzalarni ulashish</li>
+        </ul>
+      </div>
+      <div class="role-card featured reveal">
+        <div class="role-emoji">👨‍👩‍👦</div>
+        <h3 data-i18n="role.parent">Ota-ona</h3>
+        <ul>
+          <li data-i18n="role.pa1">Oddiy natija paneli</li>
+          <li data-i18n="role.pa2">O'tkazib yuborilgan seans haqida ogohlantirish</li>
+          <li data-i18n="role.pa3">Har bola uchun oylik obuna</li>
+          <li data-i18n="role.pa4">Nazoratsiz xotirjamlik</li>
+        </ul>
+        <div class="role-flag" data-i18n="role.flag">Obunani to'laydi</div>
+      </div>
+      <div class="role-card reveal">
+        <div class="role-emoji">🛠️</div>
+        <h3 data-i18n="role.admin">Administrator</h3>
+        <ul>
+          <li data-i18n="role.a1">Mashg'ulot kontentini boshqaradi</li>
+          <li data-i18n="role.a2">Narx kampaniyalarini o'tkazadi</li>
+          <li data-i18n="role.a3">Foydalanuvchi ma'lumotlarini nazorat qiladi</li>
+          <li data-i18n="role.a4">Kutubxonani yangilab turadi</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scouting -->
+  <section class="section scout" id="scout">
+    <div class="scout-inner">
+      <div class="scout-copy reveal">
+        <span class="eyebrow" data-i18n="scout.eyebrow">Kashf etiling</span>
+        <h2 data-i18n="scout.title">O'yiningizni yuklang. Skautlar ko'z o'ngida bo'ling.</h2>
+        <p data-i18n="scout.text">Parvoz shunchaki mashg'ulot emas — bu vitrina. Yosh futbolchilar o'yin videolarini yuklaydi, profil yaratadi va o'zini karerasini o'zgartira oladigan skautlarga taqdim etadi.</p>
+        <ul class="check-list">
+          <li data-i18n="scout.c1">O'yin va mashg'ulot videolarini yuklash</li>
+          <li data-i18n="scout.c2">Ulashsa bo'ladigan o'yinchi profili</li>
+          <li data-i18n="scout.c3">Video yonida natija ma'lumotlari</li>
+        </ul>
+        <a href="#pricing" class="btn btn-primary" data-i18n="scout.cta">Profil yaratish</a>
+      </div>
+      <div class="scout-visual reveal">
+        <div class="video-card">
+          <div class="video-thumb">
+            <div class="play">▶</div>
+            <div class="video-live">● REC</div>
+          </div>
+          <div class="video-meta">
+            <div class="video-avatar"><img src="assets/logo.png" alt=""/></div>
+            <div>
+              <strong data-i18n="scout.vtitle">O'yin lahzalari</strong>
+              <span data-i18n="scout.vmeta">Qanot · U14 · 12-daraja</span>
+            </div>
+            <div class="video-pts" data-i18n="scout.vpts">+250 ball</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="section pricing" id="pricing">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="pricing.eyebrow">Narx</span>
+      <h2 data-i18n="pricing.title">Bitta narx. Hamma narsa ichida.</h2>
+      <p class="section-lead" data-i18n="pricing.lead">Oddiy va shaffof. Ota-ona to'laydi.</p>
+    </div>
+    <div class="price-single reveal">
+      <div class="price-ribbon" data-i18n="pricing.badge">To'liq kirish</div>
+      <h3 data-i18n="pricing.plan">Parvoz Pro</h3>
+      <div class="price"><span class="price-val">20 000</span><span class="price-per" data-i18n="pricing.per">so'm / oy</span></div>
+      <ul class="price-list">
+        <li data-i18n="pricing.f1">Kundalik mashg'ulot rejasi</li>
+        <li data-i18n="pricing.f2">Yugurishni kuzatish, ballar va darajalar</li>
+        <li data-i18n="pricing.f3">Suv eslatmalari</li>
+        <li data-i18n="pricing.f4">Real vaqtli ogohlantirishli ota-ona paneli</li>
+        <li data-i18n="pricing.f5">Video yuklash va skaut profili</li>
+      </ul>
+      <a href="#" class="btn btn-primary btn-lg btn-full" data-i18n="pricing.cta">Obuna bo'lish</a>
+      <p class="price-note" data-i18n="pricing.note">Har bir bola uchun alohida. Admin chegirma kampaniyalarini o'tkazishi mumkin.</p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section cta">
+    <div class="cta-box reveal">
+      <img src="assets/logo.png" alt="" class="cta-logo" />
+      <h2 data-i18n="cta.title">Parvozga tayyormisiz?</h2>
+      <p data-i18n="cta.text">Yosh futbolchingizga arziydigan reja bering — va uni bajarganini bilib turish imkonini o'zingizga bering.</p>
+      <a href="#" class="btn btn-primary btn-lg" data-i18n="cta.btn">Bepul sinovni boshlash</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Parvoz" />
+        <div>
+          <strong>Parvoz</strong>
+          <span data-i18n="footer.tag">Yosh futbolchilar uchun parvoz.</span>
+        </div>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h4 data-i18n="footer.product">Mahsulot</h4>
+          <a href="#features" data-i18n="nav.features">Imkoniyatlar</a>
+          <a href="#loop" data-i18n="nav.how">Qanday ishlaydi</a>
+          <a href="#pricing" data-i18n="nav.pricing">Narx</a>
+        </div>
+        <div>
+          <h4 data-i18n="footer.for">Kimlar uchun</h4>
+          <a href="#roles" data-i18n="footer.players">O'yinchilar</a>
+          <a href="#roles" data-i18n="footer.parents">Ota-onalar</a>
+          <a href="#scout" data-i18n="footer.scouts">Skautlar</a>
+        </div>
+        <div>
+          <h4 data-i18n="footer.company">Kompaniya</h4>
+          <a href="#" data-i18n="footer.about">Biz haqimizda</a>
+          <a href="#" data-i18n="footer.contact">Aloqa</a>
+          <a href="#" data-i18n="footer.privacy">Maxfiylik</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.rights">© 2026 Parvoz. Barcha huquqlar himoyalangan.</span>
+      <span data-i18n="footer.motto">Mashq qil · Kuzat · Daraja osh</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
